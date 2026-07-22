@@ -1,0 +1,729 @@
+{
+  "master_users": [
+    {
+      "id": "MSTR001",
+      "username": "admin",
+      "email": "admin@kuberpay.com",
+      "salt": "996144eab1663ccd1b11eb1a042f8107",
+      "passwordHash": "f60f35363b75d9189100a94f8bcaea14001a8954359fac148a6abaf61b15d6140b32f456b5d9151f9b39da18363e17608892831d1e1c3fa70d5122fb4ca97684",
+      "role": "MASTER_ADMIN"
+    }
+  ],
+  "agents": [
+    {
+      "id": "AGT1001",
+      "name": "Rohan Sharma",
+      "mobile": "9876543210",
+      "email": "rohan@kuberpay.com",
+      "salt": "42b79da3c91bc8401d8f4d1d61acb780",
+      "passwordHash": "20376d37b335f7624e45adcb24bd36c79bec37283cd2f5692ce67a1f8bfec4c8d4729a4df5d847c99a366516419f247c8153be38afc1f412df27d22391985d78",
+      "status": "Active",
+      "balance": 140000,
+      "createdAt": "2026-07-15T10:00:00-07:00"
+    },
+    {
+      "id": "AGT1002",
+      "name": "Aarav Patel",
+      "mobile": "9876543211",
+      "email": "aarav@kuberpay.com",
+      "salt": "c929dc728385de6efc2b4535d2b0a42a",
+      "passwordHash": "f3ca06fef64e8fc34fdf05271852a7eb3a9c5c9b42287dedb20359430aab3cd25f57033f4c71b6032a1b0842eac2890fa3f53945cac429ef3241c3fb83e1db47",
+      "status": "Active",
+      "balance": 75000,
+      "createdAt": "2026-07-18T14:30:00-07:00"
+    },
+    {
+      "id": "AGT1003",
+      "salt": "42b79da3c91bc8401d8f4d1d61acb780",
+      "passwordHash": "20376d37b335f7624e45adcb24bd36c79bec37283cd2f5692ce67a1f8bfec4c8d4729a4df5d847c99a366516419f247c8153be38afc1f412df27d22391985d78",
+      "status": "Inactive",
+      "balance": 0,
+      "createdAt": "2026-07-19T09:15:00-07:00"
+    }
+  ],
+  "master_wallet": {
+    "balance": 4850000,
+    "updatedAt": "2026-07-18T14:30:00-07:00"
+  },
+  "wallet_transfers": [
+    {
+      "id": "TRF98301",
+      "date": "2026-07-15",
+      "time": "10:05:00",
+      "amount": 150000,
+      "agentId": "AGT1001",
+      "agentName": "Rohan Sharma",
+      "status": "Success"
+    },
+    {
+      "id": "TRF98302",
+      "date": "2026-07-18",
+      "time": "14:35:00",
+      "amount": 75000,
+      "agentId": "AGT1002",
+      "agentName": "Aarav Patel",
+      "status": "Success"
+    }
+  ],
+  "withdrawals": [
+    {
+      "id": "TXN1D42A3F7",
+      "date": "2026-07-21",
+      "time": "03:49:39",
+      "agentId": "AGT1001",
+      "agentName": "Rohan Sharma",
+      "customerName": "kumar",
+      "mobile": "9876544232",
+      "bankName": "Online Bank Settlement",
+      "accountHolderName": "kumar",
+      "accountNumber": "9876544232",
+      "ifscCode": "AIRP0000001",
+      "amount": 100,
+      "remarks": "OK",
+      "status": "Success",
+      "createdAt": "2026-07-21T03:49:39.735Z",
+      "paymentMode": "IMPS",
+      "utr": "KUBR639661819828"
+    },
+    {
+      "id": "TXN87D56148",
+      "date": "2026-07-21",
+      "time": "03:41:39",
+      "agentId": "AGT1001",
+      "agentName": "Rohan Sharma",
+      "customerName": "kumar",
+      "mobile": "9876544232",
+      "bankName": "Online Bank Settlement",
+      "accountHolderName": "kumar",
+      "accountNumber": "9876544232",
+      "ifscCode": "AIRP0000001",
+      "amount": 400,
+      "remarks": "Customer Cashout",
+      "status": "Success",
+      "createdAt": "2026-07-21T03:41:39.395Z",
+      "paymentMode": "IMPS",
+      "utr": "KUBR823269274726"
+    },
+    {
+      "id": "TXN2C086524",
+      "date": "2026-07-21",
+      "time": "03:33:15",
+      "agentId": "AGT1001",
+      "agentName": "Rohan Sharma",
+      "customerName": "kumar",
+      "mobile": "9876544232",
+      "bankName": "Online Bank Settlement",
+      "accountHolderName": "kumar",
+      "accountNumber": "9876544232",
+      "ifscCode": "AIRP0000001",
+      "amount": 500,
+      "remarks": "ok",
+      "status": "Success",
+      "createdAt": "2026-07-21T03:33:15.643Z",
+      "paymentMode": "IMPS",
+      "utr": "KUBR228574490925"
+    },
+    {
+      "id": "TXN7718658D",
+      "date": "2026-07-21",
+      "time": "03:12:13",
+      "agentId": "AGT1001",
+      "agentName": "Rohan Sharma",
+      "customerName": "kumar",
+      "mobile": "9876544232",
+      "bankName": "Online Bank Settlement",
+      "accountHolderName": "kumar",
+      "accountNumber": "9876544232",
+      "ifscCode": "AIRP0000001",
+      "amount": 5000,
+      "remarks": "ok",
+      "status": "Pending",
+      "createdAt": "2026-07-21T03:12:13.980Z",
+      "paymentMode": "IMPS",
+      "utr": "KUBR330144110630"
+    },
+    {
+      "id": "TXN56A5EAF9",
+      "date": "2026-07-21",
+      "time": "02:51:34",
+      "agentId": "AGT1001",
+      "agentName": "Rohan Sharma",
+      "customerName": "Rohit Kumar Mahato ",
+      "mobile": "9693349936",
+      "bankName": "Airtel payment Bank ",
+      "accountHolderName": "Rohit Kumar Mahato ",
+      "accountNumber": "9693349936",
+      "ifscCode": "AIRP0000001",
+      "amount": 4000,
+      "remarks": "Customer Cashout",
+      "status": "Pending",
+      "createdAt": "2026-07-21T02:51:34.841Z"
+    },
+    {
+      "id": "TXN10001",
+      "date": "2026-07-16",
+      "time": "11:20:00",
+      "agentId": "AGT1001",
+      "agentName": "Rohan Sharma",
+      "customerName": "Sanjay Kumar",
+      "mobile": "9988776655",
+      "bankName": "State Bank of India",
+      "accountHolderName": "Sanjay Kumar",
+      "accountNumber": "12345678901",
+      "ifscCode": "SBIN0001234",
+      "amount": 25000,
+      "remarks": "Business Payout",
+      "status": "Success",
+      "createdAt": "2026-07-16T11:20:00-07:00"
+    },
+    {
+      "id": "TXN10002",
+      "date": "2026-07-17",
+      "time": "15:45:00",
+      "agentId": "AGT1001",
+      "agentName": "Rohan Sharma",
+      "customerName": "Rajesh Gupta",
+      "mobile": "9876123456",
+      "bankName": "HDFC Bank",
+      "accountHolderName": "Rajesh Gupta",
+      "accountNumber": "987654321012",
+      "ifscCode": "HDFC0000123",
+      "amount": 10000,
+      "remarks": "Salary Payout",
+      "status": "Success",
+      "createdAt": "2026-07-17T15:45:00-07:00"
+    },
+    {
+      "id": "TXN10003",
+      "date": "2026-07-19",
+      "time": "12:10:00",
+      "agentId": "AGT1002",
+      "agentName": "Aarav Patel",
+      "customerName": "Sunita Sharma",
+      "mobile": "9123456789",
+      "bankName": "ICICI Bank",
+      "accountHolderName": "Sunita Sharma",
+      "accountNumber": "554433221100",
+      "ifscCode": "ICIC0000456",
+      "amount": 15000,
+      "remarks": "Medical Expense",
+      "status": "Pending",
+      "createdAt": "2026-07-19T12:10:00-07:00"
+    },
+    {
+      "id": "TXN10004",
+      "date": "2026-07-20",
+      "time": "10:30:00",
+      "agentId": "AGT1001",
+      "agentName": "Rohan Sharma",
+      "customerName": "Vikram Singh",
+      "mobile": "9345678901",
+      "bankName": "Axis Bank",
+      "accountHolderName": "Vikram Singh",
+      "accountNumber": "112233445566",
+      "ifscCode": "UTIB0000789",
+      "amount": 5000,
+      "remarks": "Vendor Payment",
+      "status": "Failed",
+      "createdAt": "2026-07-20T10:30:00-07:00"
+    }
+  ],
+  "activity_logs": [
+    {
+      "id": "LOG834F029F",
+      "timestamp": "2026-07-21T03:52:56.327Z",
+      "userId": "MSTR001",
+      "userName": "admin",
+      "role": "MASTER_ADMIN",
+      "activity": "Login",
+      "details": "Logged into Master Admin Panel",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "LOG887BB31D",
+      "timestamp": "2026-07-21T03:49:39.754Z",
+      "userId": "AGT1001",
+      "userName": "Rohan Sharma",
+      "role": "AGENT",
+      "activity": "Customer Withdrawal Submitted",
+      "details": "Submitted withdrawal of ₹100 for kumar. Transaction ID: TXN1D42A3F7",
+      "ipAddress": "45.159.74.60"
+    },
+    {
+      "id": "LOG099F8A45",
+      "timestamp": "2026-07-21T03:49:20.018Z",
+      "userId": "AGT1001",
+      "userName": "Rohan Sharma",
+      "role": "AGENT",
+      "activity": "Login",
+      "details": "Logged into Agent Panel",
+      "ipAddress": "45.159.74.60"
+    },
+    {
+      "id": "LOG8848EF13",
+      "timestamp": "2026-07-21T03:41:39.410Z",
+      "userId": "AGT1001",
+      "userName": "Rohan Sharma",
+      "role": "AGENT",
+      "activity": "Customer Withdrawal Submitted",
+      "details": "Submitted withdrawal of ₹400 for kumar. Transaction ID: TXN87D56148",
+      "ipAddress": "45.159.74.60"
+    },
+    {
+      "id": "LOG77F73E14",
+      "timestamp": "2026-07-21T03:41:27.044Z",
+      "userId": "AGT1001",
+      "userName": "Rohan Sharma",
+      "role": "AGENT",
+      "activity": "Login",
+      "details": "Logged into Agent Panel",
+      "ipAddress": "45.159.74.60"
+    },
+    {
+      "id": "LOG97ABEE38",
+      "timestamp": "2026-07-21T03:33:15.659Z",
+      "userId": "AGT1001",
+      "userName": "Rohan Sharma",
+      "role": "AGENT",
+      "activity": "Customer Withdrawal Submitted",
+      "details": "Submitted withdrawal of ₹500 for kumar. Transaction ID: TXN2C086524",
+      "ipAddress": "45.159.74.60"
+    },
+    {
+      "id": "LOG3ED5BE9F",
+      "timestamp": "2026-07-21T03:33:03.277Z",
+      "userId": "AGT1001",
+      "userName": "Rohan Sharma",
+      "role": "AGENT",
+      "activity": "Login",
+      "details": "Logged into Agent Panel",
+      "ipAddress": "45.159.74.60"
+    },
+    {
+      "id": "LOG5D3E9F4B",
+      "timestamp": "2026-07-21T03:32:22.834Z",
+      "userId": "MSTR001",
+      "userName": "admin",
+      "role": "MASTER_ADMIN",
+      "activity": "Login",
+      "details": "Logged into Master Admin Panel",
+      "ipAddress": "45.159.74.60"
+    },
+    {
+      "id": "LOGD344E062",
+      "timestamp": "2026-07-21T03:25:41.794Z",
+      "userId": "MSTR001",
+      "userName": "admin",
+      "role": "MASTER_ADMIN",
+      "activity": "Login",
+      "details": "Logged into Master Admin Panel",
+      "ipAddress": "45.159.74.60"
+    },
+    {
+      "id": "LOGCCDE255B",
+      "timestamp": "2026-07-21T03:22:49.444Z",
+      "userId": "AGT1001",
+      "userName": "Rohan Sharma",
+      "role": "AGENT",
+      "activity": "Login",
+      "details": "Logged into Agent Panel",
+      "ipAddress": "45.159.74.60"
+    },
+    {
+      "id": "LOG80C958F2",
+      "timestamp": "2026-07-21T03:17:41.996Z",
+      "userId": "MSTR001",
+      "userName": "admin",
+      "role": "MASTER_ADMIN",
+      "activity": "Login",
+      "details": "Logged into Master Admin Panel",
+      "ipAddress": "45.159.74.60"
+    },
+    {
+      "id": "LOG58243C1F",
+      "timestamp": "2026-07-21T03:12:13.997Z",
+      "userId": "AGT1001",
+      "userName": "Rohan Sharma",
+      "role": "AGENT",
+      "activity": "Customer Withdrawal Submitted",
+      "details": "Submitted withdrawal of ₹5,000 for kumar. Transaction ID: TXN7718658D",
+      "ipAddress": "45.159.74.60"
+    },
+    {
+      "id": "LOGB2B34771",
+      "timestamp": "2026-07-21T03:11:55.369Z",
+      "userId": "AGT1001",
+      "userName": "agent",
+      "role": "AGENT",
+      "activity": "Add Beneficiary",
+      "details": "Added beneficiary kumar (9876544232)",
+      "ipAddress": "45.159.74.60"
+    },
+    {
+      "id": "LOGD2166612",
+      "timestamp": "2026-07-21T03:10:25.939Z",
+      "userId": "AGT1001",
+      "userName": "Rohan Sharma",
+      "role": "AGENT",
+      "activity": "Login",
+      "details": "Logged into Agent Panel",
+      "ipAddress": "45.159.74.60"
+    },
+    {
+      "id": "LOG55429C81",
+      "timestamp": "2026-07-21T02:58:30.138Z",
+      "userId": "AGT1001",
+      "userName": "Rohan Sharma",
+      "role": "AGENT",
+      "activity": "Login",
+      "details": "Logged into Agent Panel",
+      "ipAddress": "45.159.74.60"
+    },
+    {
+      "id": "LOGD4871F9C",
+      "timestamp": "2026-07-21T02:57:02.064Z",
+      "userId": "MSTR001",
+      "userName": "admin",
+      "role": "MASTER_ADMIN",
+      "activity": "Login",
+      "details": "Logged into Master Admin Panel",
+      "ipAddress": "45.159.74.60"
+    },
+    {
+      "id": "LOG451BC360",
+      "timestamp": "2026-07-21T02:56:31.419Z",
+      "userId": "AGT1001",
+      "userName": "Rohan Sharma",
+      "role": "AGENT",
+      "activity": "Login",
+      "details": "Logged into Agent Panel",
+      "ipAddress": "45.159.74.60"
+    },
+    {
+      "id": "LOGA98415AE",
+      "timestamp": "2026-07-21T02:54:53.150Z",
+      "userId": "AGT1001",
+      "userName": "Rohan Sharma",
+      "role": "AGENT",
+      "activity": "Login",
+      "details": "Logged into Agent Panel",
+      "ipAddress": "45.159.74.60"
+    },
+    {
+      "id": "LOG0DAAC3CC",
+      "timestamp": "2026-07-21T02:54:05.012Z",
+      "userId": "MSTR001",
+      "userName": "admin",
+      "role": "MASTER_ADMIN",
+      "activity": "Update Agent",
+      "details": "Updated details for Agent undefined (AGT1003)",
+      "ipAddress": "45.159.74.60"
+    },
+    {
+      "id": "LOG3A0A6E2F",
+      "timestamp": "2026-07-21T02:54:03.769Z",
+      "userId": "MSTR001",
+      "userName": "admin",
+      "role": "MASTER_ADMIN",
+      "activity": "Update Agent",
+      "details": "Updated details for Agent Priya Singh (AGT1003)",
+      "ipAddress": "45.159.74.60"
+    },
+    {
+      "id": "LOGF3EF7077",
+      "timestamp": "2026-07-21T02:53:32.669Z",
+      "userId": "MSTR001",
+      "userName": "admin",
+      "role": "MASTER_ADMIN",
+      "activity": "Login",
+      "details": "Logged into Master Admin Panel",
+      "ipAddress": "45.159.74.60"
+    },
+    {
+      "id": "LOGB6A75EA5",
+      "timestamp": "2026-07-21T02:51:34.858Z",
+      "userId": "AGT1001",
+      "userName": "Rohan Sharma",
+      "role": "AGENT",
+      "activity": "Customer Withdrawal Submitted",
+      "details": "Submitted withdrawal of ₹4,000 for Rohit Kumar Mahato . Transaction ID: TXN56A5EAF9",
+      "ipAddress": "45.159.74.60"
+    },
+    {
+      "id": "LOG516707AC",
+      "timestamp": "2026-07-21T02:50:19.749Z",
+      "userId": "AGT1001",
+      "userName": "Rohan Sharma",
+      "role": "AGENT",
+      "activity": "Login",
+      "details": "Logged into Agent Panel",
+      "ipAddress": "45.159.74.60"
+    },
+    {
+      "id": "LOGB191633F",
+      "timestamp": "2026-07-21T02:48:47.334Z",
+      "userId": "MSTR001",
+      "userName": "admin",
+      "role": "MASTER_ADMIN",
+      "activity": "Login",
+      "details": "Logged into Master Admin Panel",
+      "ipAddress": "45.159.74.60"
+    },
+    {
+      "id": "LOG001",
+      "timestamp": "2026-07-15T10:00:00-07:00",
+      "userId": "MSTR001",
+      "userName": "admin",
+      "role": "MASTER_ADMIN",
+      "activity": "Database Seed",
+      "details": "System initial DB seeded with default master and agents.",
+      "ipAddress": "127.0.0.1"
+    }
+  ],
+  "login_logs": [
+    {
+      "id": "LLGBA491ACD",
+      "timestamp": "2026-07-21T03:52:56.326Z",
+      "userId": "MSTR001",
+      "userName": "admin",
+      "role": "MASTER_ADMIN",
+      "ipAddress": "127.0.0.1",
+      "status": "Success",
+      "details": "Successfully logged into Master Admin Panel."
+    },
+    {
+      "id": "LLG95A10C63",
+      "timestamp": "2026-07-21T03:49:20.017Z",
+      "userId": "AGT1001",
+      "userName": "Rohan Sharma",
+      "role": "AGENT",
+      "ipAddress": "45.159.74.60",
+      "status": "Success",
+      "details": "Successfully logged into Agent Panel."
+    },
+    {
+      "id": "LLGD96DD197",
+      "timestamp": "2026-07-21T03:41:27.044Z",
+      "userId": "AGT1001",
+      "userName": "Rohan Sharma",
+      "role": "AGENT",
+      "ipAddress": "45.159.74.60",
+      "status": "Success",
+      "details": "Successfully logged into Agent Panel."
+    },
+    {
+      "id": "LLGF146942A",
+      "timestamp": "2026-07-21T03:33:03.277Z",
+      "userId": "AGT1001",
+      "userName": "Rohan Sharma",
+      "role": "AGENT",
+      "ipAddress": "45.159.74.60",
+      "status": "Success",
+      "details": "Successfully logged into Agent Panel."
+    },
+    {
+      "id": "LLG59A24A29",
+      "timestamp": "2026-07-21T03:32:22.833Z",
+      "userId": "MSTR001",
+      "userName": "admin",
+      "role": "MASTER_ADMIN",
+      "ipAddress": "45.159.74.60",
+      "status": "Success",
+      "details": "Successfully logged into Master Admin Panel."
+    },
+    {
+      "id": "LLG86CE8463",
+      "timestamp": "2026-07-21T03:25:41.793Z",
+      "userId": "MSTR001",
+      "userName": "admin",
+      "role": "MASTER_ADMIN",
+      "ipAddress": "45.159.74.60",
+      "status": "Success",
+      "details": "Successfully logged into Master Admin Panel."
+    },
+    {
+      "id": "LLGF9EA33A0",
+      "timestamp": "2026-07-21T03:22:49.444Z",
+      "userId": "AGT1001",
+      "userName": "Rohan Sharma",
+      "role": "AGENT",
+      "ipAddress": "45.159.74.60",
+      "status": "Success",
+      "details": "Successfully logged into Agent Panel."
+    },
+    {
+      "id": "LLG3613B730",
+      "timestamp": "2026-07-21T03:17:41.996Z",
+      "userId": "MSTR001",
+      "userName": "admin",
+      "role": "MASTER_ADMIN",
+      "ipAddress": "45.159.74.60",
+      "status": "Success",
+      "details": "Successfully logged into Master Admin Panel."
+    },
+    {
+      "id": "LLGAE6F9A6A",
+      "timestamp": "2026-07-21T03:10:25.938Z",
+      "userId": "AGT1001",
+      "userName": "Rohan Sharma",
+      "role": "AGENT",
+      "ipAddress": "45.159.74.60",
+      "status": "Success",
+      "details": "Successfully logged into Agent Panel."
+    },
+    {
+      "id": "LLG99E9737D",
+      "timestamp": "2026-07-21T02:58:30.137Z",
+      "userId": "AGT1001",
+      "userName": "Rohan Sharma",
+      "role": "AGENT",
+      "ipAddress": "45.159.74.60",
+      "status": "Success",
+      "details": "Successfully logged into Agent Panel."
+    },
+    {
+      "id": "LLG8C39BAC3",
+      "timestamp": "2026-07-21T02:57:02.064Z",
+      "userId": "MSTR001",
+      "userName": "admin",
+      "role": "MASTER_ADMIN",
+      "ipAddress": "45.159.74.60",
+      "status": "Success",
+      "details": "Successfully logged into Master Admin Panel."
+    },
+    {
+      "id": "LLG8B9D8743",
+      "timestamp": "2026-07-21T02:56:31.418Z",
+      "userId": "AGT1001",
+      "userName": "Rohan Sharma",
+      "role": "AGENT",
+      "ipAddress": "45.159.74.60",
+      "status": "Success",
+      "details": "Successfully logged into Agent Panel."
+    },
+    {
+      "id": "LLGD6A13ABC",
+      "timestamp": "2026-07-21T02:54:53.149Z",
+      "userId": "AGT1001",
+      "userName": "Rohan Sharma",
+      "role": "AGENT",
+      "ipAddress": "45.159.74.60",
+      "status": "Success",
+      "details": "Successfully logged into Agent Panel."
+    },
+    {
+      "id": "LLG29FF8DDC",
+      "timestamp": "2026-07-21T02:53:32.669Z",
+      "userId": "MSTR001",
+      "userName": "admin",
+      "role": "MASTER_ADMIN",
+      "ipAddress": "45.159.74.60",
+      "status": "Success",
+      "details": "Successfully logged into Master Admin Panel."
+    },
+    {
+      "id": "LLGEB0B7B2D",
+      "timestamp": "2026-07-21T02:50:19.749Z",
+      "userId": "AGT1001",
+      "userName": "Rohan Sharma",
+      "role": "AGENT",
+      "ipAddress": "45.159.74.60",
+      "status": "Success",
+      "details": "Successfully logged into Agent Panel."
+    },
+    {
+      "id": "LLG85D47429",
+      "timestamp": "2026-07-21T02:48:47.334Z",
+      "userId": "MSTR001",
+      "userName": "admin",
+      "role": "MASTER_ADMIN",
+      "ipAddress": "45.159.74.60",
+      "status": "Success",
+      "details": "Successfully logged into Master Admin Panel."
+    },
+    {
+      "id": "LLG001",
+      "timestamp": "2026-07-15T10:01:00-07:00",
+      "userId": "MSTR001",
+      "userName": "admin",
+      "role": "MASTER_ADMIN",
+      "ipAddress": "127.0.0.1",
+      "status": "Success",
+      "details": "Master Admin initial login"
+    }
+  ],
+  "settings": {
+    "websiteName": "KUBER PAY",
+    "contactDetails": "support@kuberpay.com | +91 1800-KUBER-PAY",
+    "themeMode": "Light",
+    "brandColor": "#0B5ED7"
+  },
+  "notifications": [
+    {
+      "id": "NOT1C3CF8A2",
+      "timestamp": "2026-07-21T03:49:39.755Z",
+      "recipientId": "all_masters",
+      "recipientRole": "MASTER_ADMIN",
+      "message": "New withdrawal request of ₹100 submitted by agent Rohan Sharma.",
+      "type": "info",
+      "read": false
+    },
+    {
+      "id": "NOT1FE13A63",
+      "timestamp": "2026-07-21T03:41:39.411Z",
+      "recipientId": "all_masters",
+      "recipientRole": "MASTER_ADMIN",
+      "message": "New withdrawal request of ₹400 submitted by agent Rohan Sharma.",
+      "type": "info",
+      "read": false
+    },
+    {
+      "id": "NOTFDB949A5",
+      "timestamp": "2026-07-21T03:33:15.660Z",
+      "recipientId": "all_masters",
+      "recipientRole": "MASTER_ADMIN",
+      "message": "New withdrawal request of ₹500 submitted by agent Rohan Sharma.",
+      "type": "info",
+      "read": false
+    },
+    {
+      "id": "NOT0DC77921",
+      "timestamp": "2026-07-21T03:12:13.997Z",
+      "recipientId": "all_masters",
+      "recipientRole": "MASTER_ADMIN",
+      "message": "New withdrawal request of ₹5,000 submitted by agent Rohan Sharma.",
+      "type": "info",
+      "read": false
+    },
+    {
+      "id": "NOTCDD7C72A",
+      "timestamp": "2026-07-21T02:51:34.858Z",
+      "recipientId": "all_masters",
+      "recipientRole": "MASTER_ADMIN",
+      "message": "New withdrawal request of ₹4,000 submitted by agent Rohan Sharma.",
+      "type": "info",
+      "read": false
+    },
+    {
+      "id": "NOT001",
+      "timestamp": "2026-07-15T10:00:00-07:00",
+      "recipientId": "all_masters",
+      "recipientRole": "MASTER_ADMIN",
+      "message": "Welcome to KUBER PAY. Your fintech dashboard is ready.",
+      "type": "info",
+      "read": true
+    }
+  ],
+  "beneficiaries": [
+    {
+      "id": "BENE64137A1",
+      "agentId": "AGT1001",
+      "mobile": "9876544232",
+      "accountHolderName": "kumar",
+      "accountNumber": "9876544232",
+      "ifscCode": "AIRP0000001",
+      "dateAdded": "2026-07-21",
+      "status": "Verified"
+    }
+  ]
+}
