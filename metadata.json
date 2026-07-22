@@ -1,0 +1,8 @@
+{
+  "name": "Remix: KUBER PAY",
+  "description": "Premium fintech application with Master Wallet fund management, Agent Wallet, and customer secure withdrawals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
